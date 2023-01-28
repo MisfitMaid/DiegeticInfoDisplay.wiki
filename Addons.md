@@ -5,7 +5,7 @@ Obviously, to do anything, you'll need to add the following to your info.toml:
 optional_dependencies = ["DID"]
 ```
 
-## LaneProvider
+## LaneProvider (Added v0.2)
 
 A LaneProvider is a simple class that exposes a string of information to DID that the user can select to show in a particular lane. Its format is very straightforward, and the minimal example below is about all you'll need to get started!
 
